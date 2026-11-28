@@ -56,14 +56,51 @@ function renderInto(el, d){
   }
   el.innerHTML = html;
 }
+function cacheKey(lat, lon){ return "spw-wx-"+lat+","+lon; }
+function readCache(lat, lon, maxAgeMs){
+  try{
+    var raw = localStorage.getItem(cacheKey(lat, lon)); if(!raw) return null;
+    var c = JSON.parse(raw);
+    if(Date.now() - c.t < (maxAgeMs==null ? 30*60*1000 : maxAgeMs)) return c.d; // 30 min cache, per district
+  }catch(e){}
+  return null;
+}
+function readStale(lat, lon){
+  try{
+    var raw = localStorage.getItem(cacheKey(lat, lon)); if(!raw) return null;
+    return JSON.parse(raw);
+  }catch(e){ return null; }
+}
+function writeCache(lat, lon, d){
+  try{ localStorage.setItem(cacheKey(lat, lon), JSON.stringify({t: Date.now(), d: d})); }catch(e){}
+}
+function loadOne(el, lat, lon, attempt){
+  attempt = attempt || 1;
+  var cached = readCache(lat, lon);
+  if(cached){ renderInto(el, cached); return; }
+  el.innerHTML = "<p>লাইভ আবহাওয়া লোড হচ্ছে…" + (attempt>1 ? " (আবার চেষ্টা "+attempt+"/৩)" : "") + "</p>";
+  fetchWx(lat, lon).then(function(d){ writeCache(lat, lon, d); renderInto(el, d); })
+  .catch(function(){
+    if(attempt < 3){
+      setTimeout(function(){ loadOne(el, lat, lon, attempt+1); }, 2500);
+    } else {
+      var stale = readStale(lat, lon);
+      if(stale && stale.d){
+        renderInto(el, stale.d);
+        var when = new Date(stale.t);
+        var note = document.createElement("p");
+        note.className = "error";
+        note.textContent = "সতর্কতা: এটি সর্বশেষ সংরক্ষিত তথ্য (" + when.toLocaleString("bn-BD") + ") — লাইভ তথ্য এখন আনা যায়নি, তাই পুরোনো তথ্য দেখানো হচ্ছে।";
+        el.appendChild(note);
+        return;
+      }
+      el.innerHTML = '<p class="error">লাইভ আবহাওয়ার তথ্য এখন লোড করা যায়নি।</p><p>অনুগ্রহ করে পেজটি রিফ্রেশ করুন, অথবা অফিসিয়াল উৎস দেখুন: <a href="https://bmd.gov.bd/" target="_blank" rel="noopener">বাংলাদেশ আবহাওয়া অধিদপ্তর (bmd.gov.bd)</a>। এই সাইটে ভুয়া তাপমাত্রা দেখানো হয় না।</p><p><button type="button" onclick="window.location.reload()">আবার চেষ্টা করুন</button></p>';
+    }
+  });
+}
 function loadAll(){
   $all("[data-live]").forEach(function(el){
-    var lat = el.getAttribute("data-lat"), lon = el.getAttribute("data-lon");
-    el.innerHTML = "<p>লাইভ আবহাওয়া লোড হচ্ছে…</p>";
-    fetchWx(lat, lon).then(function(d){ renderInto(el, d); })
-    .catch(function(){
-      el.innerHTML = '<p class="error">লাইভ আবহাওয়ার তথ্য এখন লোড করা যায়নি।</p><p>অনুগ্রহ করে পেজটি রিফ্রেশ করুন, অথবা অফিসিয়াল উৎস দেখুন: <a href="https://bmd.gov.bd/" target="_blank" rel="noopener">বাংলাদেশ আবহাওয়া অধিদপ্তর (bmd.gov.bd)</a>। এই সাইটে ভুয়া তাপমাত্রা দেখানো হয় না।</p>';
-    });
+    loadOne(el, el.getAttribute("data-lat"), el.getAttribute("data-lon"), 1);
   });
 }
 document.addEventListener("DOMContentLoaded", function(){

@@ -46,6 +46,23 @@ pressure, sunrise/sunset, next 24 hourly values, and daily max/min for
   clear error ("লাইভ আবহাওয়ার তথ্য এখন লোড করা যায়নি") with a link to BMD —
   never a made-up temperature. The old live site's stale cached forecast
   (22 Nov labelled as today on 28 Nov) was NOT copied.
+- **Open-Meteo is sometimes slow/overloaded:** on 2026-11-28 the API returned
+  503 "service is overloaded" and 25s+ timeouts from this VM, then worked in
+  under 1s minutes later (Dhaka 23.9°C verified directly). The page therefore
+  retries the fetch automatically up to 3 times (2.5s apart) before showing
+  the error, and the error has a retry button. A failed load means the API
+  did not answer in time — not a bug in the page's request (the same request
+  returns 200 with full data when the API is healthy).
+- **Daily request limit is per IP:** at 18:49 on 2026-11-28 the cloud
+  browser's shared IP got `{"reason":"Daily API request limit exceeded.
+  Please try again tomorrow.","error":true}` from Open-Meteo, while the same
+  request from this VM returned 200 with Dhaka 23.9°C. So a visitor's own
+  phone/network normally sees live data; a shared IP that many people use
+  can hit the limit and then sees the honest error until the limit resets
+  (next day). To reduce calls, each district's data is cached in the
+  visitor's browser for 30 minutes, and if the live fetch fails but an older
+  saved copy exists, that copy is shown clearly labelled with its time —
+  never presented as live.
 - **No official warnings issued here:** `/warnings/` explains warning types
   and links to BMD (bmd.gov.bd) and FFWC (ffwc.gov.bd); it does not claim any
   current warning exists.

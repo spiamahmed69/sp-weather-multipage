@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>সেটিংস — SP Weather</title>
+<meta name="description" content="SP Weather সেটিংস — °C/°F তাপমাত্রার একক, আপনার জেলা, ডার্ক মোড। সেটিংস শুধু আপনার ব্রাউজারে সংরক্ষিত হয়। SP Weather।">
+<meta name="keywords" content="SP Weather, SP Siam Ahmed project, sp siam ahmed, md siam, md siam project, nlith agency, Bangladesh weather, আবহাওয়া, ঢাকা আবহাওয়া, Bangladesh weather forecast">
+<link rel="canonical" href="https://sp-weather-bd.netlify.app/settings/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SP Weather">
+<meta property="og:title" content="সেটিংস — SP Weather">
+<meta property="og:description" content="SP Weather সেটিংস — °C/°F তাপমাত্রার একক, আপনার জেলা, ডার্ক মোড। সেটিংস শুধু আপনার ব্রাউজারে সংরক্ষিত হয়। SP Weather।">
+<meta property="og:url" content="https://sp-weather-bd.netlify.app/settings/">
+<meta name="twitter:card" content="summary">
+<meta name="author" content="SP Siam Ahmed">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "সেটিংস — SP Weather", "url": "https://sp-weather-bd.netlify.app/settings/", "description": "SP Weather সেটিংস — °C/°F তাপমাত্রার একক, আপনার জেলা, ডার্ক মোড। সেটিংস শুধু আপনার ব্রাউজারে সংরক্ষিত হয়। SP Weather।", "isPartOf": {"@type": "WebSite", "name": "SP Weather", "url": "https://sp-weather-bd.netlify.app"}, "author": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SP Weather", "url": "https://sp-weather-bd.netlify.app", "founder": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="/" style="text-decoration:none"><span>SP</span> Weather<small>বাংলাদেশের আবহাওয়া — জেলা ধরে জেলা</small></a>
+<div class="search"><input id="districtSearch" type="search" placeholder="জেলা খুঁজুন… যেমন: ঢাকা, সিলেট, রংপুর" aria-label="জেলা খুঁজুন"><button onclick="window.location.href='/districts/'">খুঁজুন</button></div>
+<span class="pill">● অনলাইন</span>
+<button class="btn" data-unit-btn>°C / °F</button>
+<button class="btn" data-dark-btn>🌙 ডার্ক মোড</button>
+<button class="btn" id="menuBtn">☰ মেনু</button>
+</div></header>
+<nav class="mainnav" id="mainNav"><div class="in"><a href="/" class="">হোম</a><a href="/today/" class="">আজকের আবহাওয়া</a><a href="/hourly/" class="">ঘণ্টাভিত্তিক</a><a href="/forecast-7-day/" class="">৭ দিনের পূর্বাভাস</a><a href="/forecast-16-day/" class="">১৬ দিনের পূর্বাভাস</a><a href="/districts/" class="">জেলাসমূহ</a><a href="/news/" class="">সংবাদ</a><a href="/warnings/" class="">সতর্কবার্তা</a><a href="/map/" class="">মানচিত্র</a><a href="/about/" class="">আমাদের সম্পর্কে</a><a href="/settings/" class="active">সেটিংস</a></div></nav>
+<main class="wrap">
+
+<p class="breadcrumb">হোম / সেটিংস</p>
+<h1>সেটিংস</h1>
+<p>এই সেটিংসগুলো শুধু আপনার ব্রাউজারে (localStorage-এ) সংরক্ষিত হয় — সার্ভারে কিছু পাঠানো হয় না।</p>
+<div class="card"><h3>তাপমাত্রার একক</h3><p><button class="btn primary" data-unit-btn>°C / °F বদলান</button></p>
+<h3>ডার্ক মোড</h3><p><button class="btn" data-dark-btn>🌙 ডার্ক মোড চালু/বন্ধ</button></p>
+<h3>আমার জেলা</h3><p><select id="myDistrict"><option value="">— জেলা বেছে নিন —</option>
+<option value="dhaka">ঢাকা (Dhaka)</option><option value="gazipur">গাজীপুর (Gazipur)</option><option value="narayanganj">নারায়ণগঞ্জ (Narayanganj)</option><option value="tangail">টাঙ্গাইল (Tangail)</option><option value="kishoreganj">কিশোরগঞ্জ (Kishoreganj)</option><option value="manikganj">মানিকগঞ্জ (Manikganj)</option><option value="munshiganj">মুন্সিগঞ্জ (Munshiganj)</option><option value="narsingdi">নরসিংদী (Narsingdi)</option><option value="faridpur">ফরিদপুর (Faridpur)</option><option value="gopalganj">গোপালগঞ্জ (Gopalganj)</option><option value="madaripur">মাদারীপুর (Madaripur)</option><option value="rajbari">রাজবাড়ী (Rajbari)</option><option value="shariatpur">শরীয়তপুর (Shariatpur)</option><option value="chattogram">চট্টগ্রাম (Chattogram)</option><option value="coxs-bazar">কক্সবাজার (Cox's Bazar)</option><option value="rangamati">রাঙ্গামাটি (Rangamati)</option><option value="bandarban">বান্দরবান (Bandarban)</option><option value="khagrachhari">খাগড়াছড়ি (Khagrachhari)</option><option value="cumilla">কুমিল্লা (Cumilla)</option><option value="chandpur">চাঁদপুর (Chandpur)</option><option value="lakshmipur">লক্ষ্মীপুর (Lakshmipur)</option><option value="noakhali">নোয়াখালী (Noakhali)</option><option value="feni">ফেনী (Feni)</option><option value="brahmanbaria">ব্রাহ্মণবাড়িয়া (Brahmanbaria)</option><option value="khulna">খুলনা (Khulna)</option><option value="bagerhat">বাগেরহাট (Bagerhat)</option><option value="satkhira">সাতক্ষীরা (Satkhira)</option><option value="jessore">যশোর (Jessore)</option><option value="narail">নড়াইল (Narail)</option><option value="magura">মাগুরা (Magura)</option><option value="jhenaidah">ঝিনাইদহ (Jhenaidah)</option><option value="kushtia">কুষ্টিয়া (Kushtia)</option><option value="chuadanga">চুয়াডাঙ্গা (Chuadanga)</option><option value="meherpur">মেহেরপুর (Meherpur)</option><option value="rajshahi">রাজশাহী (Rajshahi)</option><option value="chapainawabganj">চাঁপাইনবাবগঞ্জ (Chapainawabganj)</option><option value="naogaon">নওগাঁ (Naogaon)</option><option value="natore">নাটোর (Natore)</option><option value="pabna">পাবনা (Pabna)</option><option value="sirajganj">সিরাজগঞ্জ (Sirajganj)</option><option value="bogura">বগুড়া (Bogura)</option><option value="joypurhat">জয়পুরহাট (Joypurhat)</option><option value="barishal">বরিশাল (Barishal)</option><option value="bhola">ভোলা (Bhola)</option><option value="patuakhali">পটুয়াখালী (Patuakhali)</option><option value="pirojpur">পিরোজপুর (Pirojpur)</option><option value="barguna">বরগুনা (Barguna)</option><option value="jhalokati">ঝালকাঠি (Jhalokati)</option><option value="sylhet">সিলেট (Sylhet)</option><option value="moulvibazar">মৌলভীবাজার (Moulvibazar)</option><option value="habiganj">হবিগঞ্জ (Habiganj)</option><option value="sunamganj">সুনামগঞ্জ (Sunamganj)</option><option value="rangpur">রংপুর (Rangpur)</option><option value="dinajpur">দিনাজপুর (Dinajpur)</option><option value="thakurgaon">ঠাকুরগাঁও (Thakurgaon)</option><option value="panchagarh">পঞ্চগড় (Panchagarh)</option><option value="nilphamari">নীলফামারী (Nilphamari)</option><option value="lalmonirhat">লালমনিরহাট (Lalmonirhat)</option><option value="kurigram">কুড়িগ্রাম (Kurigram)</option><option value="gaibandha">গাইবান্ধা (Gaibandha)</option><option value="mymensingh">ময়মনসিংহ (Mymensingh)</option><option value="jamalpur">জামালপুর (Jamalpur)</option><option value="sherpur">শেরপুর (Sherpur)</option><option value="netrokona">নেত্রকোণা (Netrokona)</option>
+</select></p><p>জেলা বেছে নিলে সেই জেলার পেজে নিয়ে যাওয়া হবে।</p>
+<h3>নোটিফিকেশন</h3><p>এই স্ট্যাটিক সাইটে নোটিফিকেশন পাঠানো হয় না — নোটিফিকেশনের পছন্দ শুধু ভবিষ্যতের সংস্করণের জন্য রাখা হয়েছে। আবহাওয়ার সতর্কবার্তার জন্য BMD-র অফিসিয়াল চ্যানেল দেখুন।</p></div>
+
+</main>
+<footer><div class="in">
+<div class="grid"><div><strong style="color:#fff">SP Weather</strong><br>বাংলাদেশের ৬৪ জেলার আবহাওয়া, ঘণ্টাভিত্তিক ও ৭/১৬ দিনের পূর্বাভাস, সতর্কবার্তার ব্যাখ্যা ও আবহাওয়া-বিষয়ক গাইড।</div>
+<div><strong style="color:#fff">দ্রুত লিংক</strong><br><a href="/">হোম</a><br><a href="/today/">আজকের আবহাওয়া</a><br><a href="/hourly/">ঘণ্টাভিত্তিক</a><br><a href="/forecast-7-day/">৭ দিনের পূর্বাভাস</a><br><a href="/forecast-16-day/">১৬ দিনের পূর্বাভাস</a><br><a href="/districts/">জেলাসমূহ</a><br><a href="/news/">সংবাদ</a><br><a href="/warnings/">সতর্কবার্তা</a><br><a href="/map/">মানচিত্র</a><br><a href="/about/">আমাদের সম্পর্কে</a><br><a href="/faq/">জিজ্ঞাসা</a><br><a href="/contact/">যোগাযোগ</a><br><a href="/developer/">ডেভেলপার</a><br><a href="/privacy/">গোপনীয়তা নীতি</a><br><a href="/terms/">শর্তাবলি</a><br></div>
+<div><strong style="color:#fff">অফিসিয়াল উৎস</strong><br><a href="https://bmd.gov.bd/" target="_blank" rel="noopener">বাংলাদেশ আবহাওয়া অধিদপ্তর (BMD)</a><br><a href="https://ffwc.gov.bd/" target="_blank" rel="noopener">বন্যা পূর্বাভাস ও সতর্কীকরণ কেন্দ্র (FFWC)</a><br><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo — আবহাওয়ার তথ্যের উৎস</a><br><br>পূর্বাভাস মডেলের তথ্য অফিসিয়াল সতর্কবার্তার বিকল্প নয়।</div></div>
+<p class="credit">Project by <a href="https://nlith-agency.netlify.app/">Nlith Agency</a> &nbsp;|&nbsp; Developer: <a href="/developer/">SP Siam Ahmed</a>, Full Stack Web Developer, CEO Nlith Agency</p>
+</div></footer>
+<script src="/assets/js/weather.js"></script>
+</body>
+</html>

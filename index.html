@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SP Weather — বাংলাদেশের আবহাওয়া | আজকের আবহাওয়া, ৭ দিনের পূর্বাভাস, ৬৪ জেলা</title>
+<meta name="description" content="SP Weather — বাংলাদেশের ৬৪ জেলার আজকের আবহাওয়া, ঘণ্টাভিত্তিক ও ৭/১৬ দিনের পূর্বাভাস। ঢাকা থেকে কক্সবাজার — জেলা ধরে লাইভ আবহাওয়া দেখুন। SP Siam Ahmed-এর প্রজেক্ট।">
+<meta name="keywords" content="SP Weather, SP Siam Ahmed project, sp siam ahmed, md siam, md siam project, nlith agency, Bangladesh weather, আবহাওয়া, ঢাকা আবহাওয়া, Bangladesh weather forecast">
+<link rel="canonical" href="https://sp-weather-bd.netlify.app/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SP Weather">
+<meta property="og:title" content="SP Weather — বাংলাদেশের আবহাওয়া | আজকের আবহাওয়া, ৭ দিনের পূর্বাভাস, ৬৪ জেলা">
+<meta property="og:description" content="SP Weather — বাংলাদেশের ৬৪ জেলার আজকের আবহাওয়া, ঘণ্টাভিত্তিক ও ৭/১৬ দিনের পূর্বাভাস। ঢাকা থেকে কক্সবাজার — জেলা ধরে লাইভ আবহাওয়া দেখুন। SP Siam Ahmed-এর প্রজেক্ট।">
+<meta property="og:url" content="https://sp-weather-bd.netlify.app/">
+<meta name="twitter:card" content="summary">
+<meta name="author" content="SP Siam Ahmed">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "SP Weather — বাংলাদেশের আবহাওয়া | আজকের আবহাওয়া, ৭ দিনের পূর্বাভাস, ৬৪ জেলা", "url": "https://sp-weather-bd.netlify.app/", "description": "SP Weather — বাংলাদেশের ৬৪ জেলার আজকের আবহাওয়া, ঘণ্টাভিত্তিক ও ৭/১৬ দিনের পূর্বাভাস। ঢাকা থেকে কক্সবাজার — জেলা ধরে লাইভ আবহাওয়া দেখুন। SP Siam Ahmed-এর প্রজেক্ট।", "isPartOf": {"@type": "WebSite", "name": "SP Weather", "url": "https://sp-weather-bd.netlify.app"}, "author": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SP Weather", "url": "https://sp-weather-bd.netlify.app", "founder": {"@type": "Person", "name": "SP Siam Ahmed", "jobTitle": "Full Stack Web Developer", "worksFor": {"@type": "Organization", "name": "Nlith Agency", "url": "https://nlith-agency.netlify.app/"}}}</script>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="/" style="text-decoration:none"><span>SP</span> Weather<small>বাংলাদেশের আবহাওয়া — জেলা ধরে জেলা</small></a>
+<div class="search"><input id="districtSearch" type="search" placeholder="জেলা খুঁজুন… যেমন: ঢাকা, সিলেট, রংপুর" aria-label="জেলা খুঁজুন"><button onclick="window.location.href='/districts/'">খুঁজুন</button></div>
+<span class="pill">● অনলাইন</span>
+<button class="btn" data-unit-btn>°C / °F</button>
+<button class="btn" data-dark-btn>🌙 ডার্ক মোড</button>
+<button class="btn" id="menuBtn">☰ মেনু</button>
+</div></header>
+<nav class="mainnav" id="mainNav"><div class="in"><a href="/" class="active">হোম</a><a href="/today/" class="">আজকের আবহাওয়া</a><a href="/hourly/" class="">ঘণ্টাভিত্তিক</a><a href="/forecast-7-day/" class="">৭ দিনের পূর্বাভাস</a><a href="/forecast-16-day/" class="">১৬ দিনের পূর্বাভাস</a><a href="/districts/" class="">জেলাসমূহ</a><a href="/news/" class="">সংবাদ</a><a href="/warnings/" class="">সতর্কবার্তা</a><a href="/map/" class="">মানচিত্র</a><a href="/about/" class="">আমাদের সম্পর্কে</a><a href="/settings/" class="">সেটিংস</a></div></nav>
+<main class="wrap">
+
+<div class="hero">
+<p class="tag" style="background:rgba(255,255,255,.25);color:#fff">বাংলাদেশ · ৬৪ জেলা · লাইভ পূর্বাভাস</p>
+<h1>SP Weather — বাংলাদেশের আবহাওয়া</h1>
+<p>ঢাকা থেকে কক্সবাজার — আপনার জেলার আজকের আবহাওয়া, ঘণ্টাভিত্তিক পূর্বাভাস, ৭ দিন ও ১৬ দিনের পূর্বাভাস এক জায়গায়। নিচের লাইভ কার্ডে ঢাকার বর্তমান আবহাওয়া দেখুন, অথবা আপনার জেলা বেছে নিন।</p>
+<p><a href="/districts/" style="color:#fff;font-weight:700">আপনার জেলা বেছে নিন →</a> &nbsp; <a href="/today/" style="color:#fff;font-weight:700">আজকের আবহাওয়া →</a></p>
+</div>
+<div class="card"><div class="live" data-live data-lat="23.81" data-lon="90.41" data-days="7"><p>লাইভ আবহাওয়া লোড হচ্ছে… (ঢাকা)</p></div>
+<div class="grid4" data-details></div><h3>আজকের ঘণ্টাভিত্তিক পূর্বাভাস</h3><div class="hourly" data-hourly><p>লাইভ তথ্য লোড হলে এখানে দেখাবে।</p></div>
+<table><thead><tr><th>তারিখ</th><th>অবস্থা</th><th>সর্বোচ্চ / সর্বনিম্ন</th><th>বৃষ্টির সম্ভাবনা</th></tr></thead><tbody data-daily><tr><td colspan="4">লাইভ তথ্য লোড হলে এখানে দেখাবে।</td></tr></tbody></table>
+<p style="font-size:13px;color:var(--muted)">আবহাওয়ার তথ্য: Open-Meteo (open-meteo.com) — পূর্বাভাস মডেলের তথ্য। এটি বাংলাদেশ আবহাওয়া অধিদপ্তরের (BMD, bmd.gov.bd) অফিসিয়াল সতর্কবার্তার বিকল্প নয়।</p></div>
+<h2>আবহাওয়ার বিস্তারিত</h2>
+<p>উপরের কার্ডে লাইভ তথ্য দেখানো হয় — আর্দ্রতা, বাতাসের গতি ও দিক, বৃষ্টির সম্ভাবনা, মেঘের পরিমাণ, বায়ুচাপ ও অনুভূত তাপমাত্রা। তথ্য আসে Open-Meteo থেকে, আপনার ব্রাউজারে সরাসরি। লাইভ তথ্য লোড না হলে ভুয়া তাপমাত্রা দেখানো হয় না — তখন স্পষ্ট বার্তা দেখাবে।</p>
+<div class="notice blue"><strong>মনে রাখবেন:</strong> ৭ দিনের পূর্বাভাস প্রথম ৩ দিন সবচেয়ে নির্ভরযোগ্য; যত দূরের দিন, অনিশ্চয়তা তত বেশি। ১৬ দিনের পূর্বাভাস শুধু সাধারণ ধারণার জন্য। যেকোনো গুরুত্বপূর্ণ সিদ্ধান্তের আগে বাংলাদেশ আবহাওয়া অধিদপ্তরের (BMD) অফিসিয়াল সতর্কবার্তা দেখুন।</div>
+<h2>৮ বিভাগ</h2>
+<div class="grid"><div class="district-card"><h3><a href="/divisions/dhaka/">ঢাকা বিভাগ (Dhaka)</a></h3><p>13টি জেলা</p><p><a href="/divisions/dhaka/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/chattogram/">চট্টগ্রাম বিভাগ (Chattogram)</a></h3><p>11টি জেলা</p><p><a href="/divisions/chattogram/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/khulna/">খুলনা বিভাগ (Khulna)</a></h3><p>10টি জেলা</p><p><a href="/divisions/khulna/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/rajshahi/">রাজশাহী বিভাগ (Rajshahi)</a></h3><p>8টি জেলা</p><p><a href="/divisions/rajshahi/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/barishal/">বরিশাল বিভাগ (Barishal)</a></h3><p>6টি জেলা</p><p><a href="/divisions/barishal/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/sylhet/">সিলেট বিভাগ (Sylhet)</a></h3><p>4টি জেলা</p><p><a href="/divisions/sylhet/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/rangpur/">রংপুর বিভাগ (Rangpur)</a></h3><p>8টি জেলা</p><p><a href="/divisions/rangpur/">জেলাগুলো দেখুন →</a></p></div><div class="district-card"><h3><a href="/divisions/mymensingh/">ময়মনসিংহ বিভাগ (Mymensingh)</a></h3><p>4টি জেলা</p><p><a href="/divisions/mymensingh/">জেলাগুলো দেখুন →</a></p></div></div>
+<h2>আবহাওয়া-বিষয়ক গাইড</h2>
+<div class="grid">
+<div class="district-card"><h3><a href="/news/kalboishakhi/">কালবৈশাখী: কী, কেন হয়, কী করবেন</a></h3><p>ব্যাখ্যামূলক গাইড — কোনো বাস্তব ঘটনার সংবাদ নয়।</p></div>
+<div class="district-card"><h3><a href="/news/cyclone-preparedness/">ঘূর্ণিঝড়ের প্রস্তুতি</a></h3><p>আগে থেকে কী প্রস্তুতি নেবেন, সতর্কবার্তা শুনলে কী করবেন।</p></div>
+<div class="district-card"><h3><a href="/news/flood-preparedness/">বন্যার প্রস্তুতি</a></h3><p>বন্যার আগে, বন্যার সময় ও পরে করণীয়।</p></div>
+<div class="district-card"><h3><a href="/news/heatwave/">তাপপ্রবাহে সুরক্ষা</a></h3><p>গরমে সুস্থ থাকার উপায় ও সতর্কতা।</p></div>
+</div>
+<p><a href="/news/">সব গাইড দেখুন →</a> · <a href="/warnings/">সতর্কবার্তার ব্যাখ্যা →</a> · <a href="/map/">মানচিত্র →</a></p>
+
+</main>
+<footer><div class="in">
+<div class="grid"><div><strong style="color:#fff">SP Weather</strong><br>বাংলাদেশের ৬৪ জেলার আবহাওয়া, ঘণ্টাভিত্তিক ও ৭/১৬ দিনের পূর্বাভাস, সতর্কবার্তার ব্যাখ্যা ও আবহাওয়া-বিষয়ক গাইড।</div>
+<div><strong style="color:#fff">দ্রুত লিংক</strong><br><a href="/">হোম</a><br><a href="/today/">আজকের আবহাওয়া</a><br><a href="/hourly/">ঘণ্টাভিত্তিক</a><br><a href="/forecast-7-day/">৭ দিনের পূর্বাভাস</a><br><a href="/forecast-16-day/">১৬ দিনের পূর্বাভাস</a><br><a href="/districts/">জেলাসমূহ</a><br><a href="/news/">সংবাদ</a><br><a href="/warnings/">সতর্কবার্তা</a><br><a href="/map/">মানচিত্র</a><br><a href="/about/">আমাদের সম্পর্কে</a><br><a href="/faq/">জিজ্ঞাসা</a><br><a href="/contact/">যোগাযোগ</a><br><a href="/developer/">ডেভেলপার</a><br><a href="/privacy/">গোপনীয়তা নীতি</a><br><a href="/terms/">শর্তাবলি</a><br></div>
+<div><strong style="color:#fff">অফিসিয়াল উৎস</strong><br><a href="https://bmd.gov.bd/" target="_blank" rel="noopener">বাংলাদেশ আবহাওয়া অধিদপ্তর (BMD)</a><br><a href="https://ffwc.gov.bd/" target="_blank" rel="noopener">বন্যা পূর্বাভাস ও সতর্কীকরণ কেন্দ্র (FFWC)</a><br><a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo — আবহাওয়ার তথ্যের উৎস</a><br><br>পূর্বাভাস মডেলের তথ্য অফিসিয়াল সতর্কবার্তার বিকল্প নয়।</div></div>
+<p class="credit">Project by <a href="https://nlith-agency.netlify.app/">Nlith Agency</a> &nbsp;|&nbsp; Developer: <a href="/developer/">SP Siam Ahmed</a>, Full Stack Web Developer, CEO Nlith Agency</p>
+</div></footer>
+<script src="/assets/js/weather.js"></script>
+</body>
+</html>
